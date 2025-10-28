@@ -60,7 +60,7 @@ nav a:hover{
 }
 
 .brand-box{
-  flex: 0 0 400px;      /* largura fixa do “retângulo” */
+  flex: 0 0 650px;      /* largura fixa do “retângulo” */
   height: 56px;         /* altura do retângulo */
   border: 1px solid #e6eef4;
   border-radius: 12px;
@@ -1656,4 +1656,5 @@ section[id], [id][role="region"] {
   .hamb.red.active span:nth-child(3) {
     transform: translateY(-6px) rotate(-45deg);
   }
+
 }
