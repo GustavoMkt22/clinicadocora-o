@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dr. Rodrigo Rodrigues — Cardiologia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<!-- coloque antes de </body> -->
+<script src="script.js"></script>
+<body>
+
+ <header class="site-header">
+  <div class="nav">
+    <!-- LOGO: sempre visível -->
+    <a href="/" class="brand-box" aria-label="Página inicial">
+      <img src="logo.jpg" alt="Clínica do Coração">
+    </a>
+
+    <!-- Botão hamburguer: aparece no mobile -->
+    <button class="hamb red" id="hamb" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <!-- Menu: visível no desktop; no mobile abre como dropdown -->
+    <nav id="mainNav" class="menu" role="navigation">
+      <a href="#sobre">Sobre</a>
+      <a href="#especialidades">Especialidades</a>
+      <a href="#agendas">Agendamentos</a>
+      <a href="#planos">Planos</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div>
+      <h1>
+        Cuidado com o coração que vai
+        <span class="highlight">além do diagnóstico</span>
+      </h1>
+    <p>
+  Cuidar do coração é mais do que tratar doenças — é entender pessoas. Em <strong>Gurupi-TO</strong>, unimos tecnologia e acolhimento para transformar vidas com cada batimento.</p>
+      <a class="cta" href="#agendas">Agendar Consulta</a>
+    </div>
+
+    <!-- wrapper com halo branco atrás da foto -->
+    <div class="photo-wrap">
+      <img src="foto.png" alt="Dr. Rodrigo Rodrigues — Cardiologista">
+    </div>
+  </section>
+
+  <!-- ECG animado -->
+  <canvas id="ecg" aria-hidden="true"></canvas>
+
+  <!-- Diferenciais -->
+  <section id="diferenciais" class="features fade">
+    <div class="features-grid">
+      <article class="feature">
+        <svg viewBox="0 0 24 24" class="ico"><path d="M12 7.35l-1.45-1.32a2.5 2.5 0 10-3.54 3.53L12 13l4.99-3.44a2.5 2.5 0 00-3.54-3.53L12 7.35z" fill="currentColor"/><path d="M3 15.5c0-.83.67-1.5 1.5-1.5H9c.7 0 1.37.25 1.9.7l.9.77h3.9a2 2 0 010 4H8.7a3.5 3.5 0 01-2.34-.9L3 16.9v-1.4z" fill="currentColor"/></svg>
+        <h3>Atendimento Humanizado</h3>
+        <p>Foco total no paciente, com tempo dedicado para entender cada necessidade individual.</p>
+      </article>
+
+      <article class="feature">
+        <svg viewBox="0 0 24 24" class="ico"><path d="M7 3h6v2H7V3zm7 3H6v2h3v3.09A5.5 5.5 0 0011.5 21H20v-2h-6.77A3.5 3.5 0 019 15.5V8h5V6z" fill="currentColor"/><path d="M4 20h16v2H4z" fill="currentColor"/></svg>
+        <h3>Tecnologia de Ponta</h3>
+        <p>Utilização dos melhores equipamentos para diagnósticos precisos e confiáveis.</p>
+      </article>
+
+      <article class="feature">
+        <svg viewBox="0 0 24 24" class="ico"><path d="M12 2a6 6 0 00-6 6c0 4.5 6 12 6 12s6-7.5 6-12a6 6 0 00-6-6zm0 8a2 2 0 110-4 2 2 0 010 4z" fill="currentColor"/></svg>
+        <h3>O coração de Gurupi Bate Aqui</h3>
+        <p>Cada paciente é tratado com o cuidado que transforma diagnóstico em vida.</p>
+      </article>
+    </div>
+  </section>
+<!-- Sobre a Clínica -->
+<section id="sobre" class="fade">
+  <h2 class="heart">Sobre a Clínica</h2>
+  <p>
+    A <strong>Clínica Popular do Coração</strong> é referência em cuidados cardiológicos acessíveis, 
+    com equipe multiprofissional e estrutura moderna voltada ao diagnóstico e tratamento de doenças cardiovasculares. 
+    Nosso compromisso é oferecer atendimento humanizado, tecnologia de ponta e precisão nos resultados, 
+    promovendo mais saúde e qualidade de vida para nossos pacientes.
+  </p>
+
+  <div class="stats">
+    <div>
+      <div class="stat" data-target="10">0</div>
+      <div class="label">Anos de Atuação</div>
+    </div>
+    <div>
+      <div class="stat" data-target="8000">0</div>
+      <div class="label">Atendimentos Realizados</div>
+    </div>
+  </div>
+</section>
+  <!-- Especialidades -->
+  <section id="especialidades" class="fade">
+    <h2>Especialidades</h2>
+    <div class="cards">
+      <article class="card">
+        <div class="line">
+          <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3a9 9 0 019 9h-2a7 7 0 10-7 7v2A9 9 0 0112 3z"/></svg>
+          <div><h3>Cardiologia Preventiva</h3><p>Mapeamento de risco e planos personalizados.</p></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="line">
+          <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M3 4h18v2H3v14h18v-2H5V4z"/></svg>
+          <div><h3>Check-up Cardiovascular</h3><p>Exames e protocolos atualizados para diagnóstico precoce.</p></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="line">
+          <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M4 12h6l2-3 2 6 2-4h4v2h-3l-3 6-2-6-2 3H4z"/></svg>
+          <div><h3>Eletro & Ecocardiograma</h3><p>Análise elétrica e estrutural do coração com precisão.</p></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="line">
+          <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4h10v2H7zM5 8h14v2H5z"/></svg>
+          <div><h3>Avaliação Pré-Operatória</h3><p>Estratificação de risco e liberação cirúrgica com segurança.</p></div>
+        </div>
+      </article>
+    </div>
+  </section>
+<section id="planos" class="fade">
+  <h2>Planos Atendidos</h2>
+
+    <ul class="plans-track" id="plansTrack" aria-label="Planos atendidos">
+      <li class="plans-item"><img src="IPASGU.png" alt="Plano IPASGU"></li>
+      <li class="plans-item menor"><img src="servir.png" alt="Plano Servir"></li>
+      <li class="plans-item"><img src="medprev.png" alt="Plano MedPrev"></li>
+      <li class="plans-item"><img src="correios.webp" alt="Plano Correios"></li>
+    </ul>
+  </div>
+
+  <p class="plans-note">*Consulte nossa equipe para confirmar cobertura e regras do seu plano.</p>
+</section>
+ <!-- Agendamentos -->
+<section id="agendas" class="agendas fade">
+  <h2>Agendamento </h2>
+
+  <div class="clinic-grid one">
+    <article class="clinic-card">
+      <div class="clinic-head">
+        <span class="dot"></span>
+        <h3>Clínica Popular do Coração</h3>
+      </div>
+
+      <p class="city">Gurupi — TO</p>
+      <p class="addr">Av. Alagoas, 2020 - St. Central, Gurupi - TO, 77405-080</p>
+
+      <div class="btn-row">
+        <a class="btn-mini btn-wa"
+           href="https://api.whatsapp.com/send?phone=556333127037&text=Ol%C3%A1%2C%20quero%20agendar%20minha%20consulta%20com%20o%20Dr.%20Celso!"
+           target="_blank" rel="noopener">WhatsApp</a>
+
+        <a class="btn-mini btn-map"
+           href="https://maps.app.goo.gl/SokntbZc5jrkN6NK6" target="_blank" rel="noopener">
+           Ver no Mapa
+        </a>
+
+        <a class="btn-mini btn-call" href="tel:++556333127037">Ligar</a>
+      </div>
+
+      <!-- opcional: badge de planos aceitos -->
+      <span class="badge">Planos: IPASGU · Servir · MedPrev · Correios</span>
+    </article>
+  </div>
+</section>
+
+  <!-- FAQ -->
+  <section id="faq" class="fade">
+    <h2>Dúvidas Frequentes</h2>
+    <div class="faq">
+      <div class="faq-item"><div class="faq-q">Quando procurar um cardiologista?<span>+</span></div><div class="faq-a">Dor no peito, palpitações, falta de ar ou histórico familiar.</div></div>
+      <div class="faq-item"><div class="faq-q">Check-up é necessário sem sintomas?<span>+</span></div><div class="faq-a">Sim. O check-up identifica riscos precocemente.</div></div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="fade">
+    <h2>Fale com nossa equipe</h2>
+    <a class="cta" href="#agendas">Ver Agendamentos</a>
+  </section>
+
+  <footer>© 2025 Dr. Celso Carneiro Filho — Médico Cardiologista.</footer>
+
+  <a href="https://www.instagram.com/clinicapopulardocoracaogpi?igsh=MWhzd2xmbWJmNXNwZQ==" target="_blank" class="float-ig" aria-label="Instagram">
+  <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+    <path d="M224,141c-63.6,0-115,51.4-115,115s51.4,115,115,115s115-51.4,115-115S287.6,141,224,141z M224,324
+      c-37.8,0-68.5-30.7-68.5-68.5S186.2,187,224,187s68.5,30.7,68.5,68.5S261.8,324,224,324z M370.5,136
+      c0,14.9-12.1,27-27,27s-27-12.1-27-27s12.1-27,27-27S370.5,121.1,370.5,136z M448,80v352c0,44.2-35.8,80-80,80H80
+      c-44.2,0-80-35.8-80-80V80C0,35.8,35.8,0,80,0h288C412.2,0,448,35.8,448,80z M398.8,80c0-11.2-9.1-20.3-20.3-20.3H69.5
+      C58.3,59.7,49.2,68.8,49.2,80v352c0,11.2,9.1,20.3,20.3,20.3h308.9c11.2,0,20.3-9.1,20.3-20.3L398.8,80L398.8,80z"/>
+  </svg>
+</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
